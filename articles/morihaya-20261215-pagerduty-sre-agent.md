@@ -78,7 +78,7 @@ https://learn.microsoft.com/en-us/azure/sre-agent/set-up-pagerduty-indexing
 
 ![plan-responce](/images/morihaya-20261215-pagerduty-sre-agent/2026-12-15-02-19-58.png)
 
-「エージェント自立性レベル」については現在は`レビューモード`を選択しています。将来的には`自立（規定）`による自動復旧も任せるかは慎重な検討が必要になるでしょう。
+「エージェント自律性レベル」については現在は`レビューモード`を選択しています。将来的には`自律（規定）`による自動復旧も任せるかは慎重な検討が必要になるでしょう。
 
 この一連の設定で私が気に入っているのは、各プロダクトの監視設定（New RelicのAlert ConditionやWorkflowなど）を変更して、これまでPDに通知していたアラートを「ASAにも」通知してもらう必要がない点です。
 
