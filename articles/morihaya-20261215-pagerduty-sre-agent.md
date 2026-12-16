@@ -56,6 +56,11 @@ ASAは私自身が一度試して「まだ少し早いかもしれない」と�
 
 ここまで手応えが見えてくると、次の欲が出てきます。ASAをSREチームの便利ツールの位置付けから、みんなで利用できる常駐型便利エージェントへの展開です。
 
+（2026-12-16追記）
+なおASAを優秀なメンバーとして育ててくれた”同僚氏”こと[@_skmkzyk](https://x.com/_skmkzyk)より「Azure SRE Agentの活用事例」の記事がPublishされたので本記事でも紹介します。サンキュー酒見さん！！
+
+https://zenn.dev/aeonpeople/articles/azure-sre-agent-our-sre-teammate
+
 ## 期待が現実になったAzure SRE AgentとPagerDutyのネイティブ連携
 
 先述のとおり、ASAはGAする前からPDとの連携を謳っていました。
