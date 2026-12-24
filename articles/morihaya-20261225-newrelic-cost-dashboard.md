@@ -9,7 +9,7 @@ topics:
   - "コスト管理"
   - "aeon"
 published: true
-published_at: "2026-12-25 08:00"
+published_at: "2026-12-25 07:00"
 publication_name: "aeonpeople"
 ---
 
