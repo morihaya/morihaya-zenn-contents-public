@@ -23,6 +23,9 @@ publication_name: "aeonpeople"
 
 今回のテーマは「New Relicの管理者目線」として、普段は利用者でもある私たちSREチームが、管理者として定期的に確認している「New Relic自体のコストを確認するダッシュボード」の紹介です。
 
+![New Relicコストモニタリング ダッシュボード構成図](/images/morihaya-20261225-newrelic-cost-dashboard/dashboard-panel-overview.png)
+*※図の中の数値や割合はすべて説明用のサンプル値です。*
+
 あればあるだけ使ってしまうのが人間だと有名な「パーキンソンの法則」にあるとおり、New Relic自体のコスト最適化もしっかりとやる必要があります。
 
 ## TL;DR
